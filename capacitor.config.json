@@ -1,0 +1,6 @@
+{
+  "appId": "com.lifesync.app",
+  "appName": "LifeSync",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

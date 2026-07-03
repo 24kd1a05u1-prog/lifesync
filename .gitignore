@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Electron build output
+dist/
+
+# Android build outputs
+android/app/build/
+android/.gradle/
+android/build/
+
+# Capacitor
+.capacitor/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.idea/
+*.iml
